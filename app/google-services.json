@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "74755466990",
+    "project_id": "chat-app-286c7",
+    "storage_bucket": "chat-app-286c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74755466990:android:9fa7e729b7ba392b2ff5ff",
+        "android_client_info": {
+          "package_name": "com.valqi.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdFbJxeFQi_sH3dSQ0d-O5oAuId8AN6nk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
